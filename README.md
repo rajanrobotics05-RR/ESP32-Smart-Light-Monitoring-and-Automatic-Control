@@ -160,6 +160,8 @@ ESP32-Smart-Light-Monitoring-and-Automatic-Control/
 ├── README.md
 └── LICENSE
 
+![ESP32 Smart Light Monitoring](ESP32_Smart_Light_Monitoring.png)
+
 👨‍💻 Developed By
 
 Rajan Robotics
